@@ -127,6 +127,7 @@ cask "ghostty"
 cask "gimp"
 cask "github"
 cask "google-chrome"
+cask "grok-bot"
 cask "halloy" # irc client
 cask "handbrake-app"
 cask "humanlayer/humanlayer/riptide-beta"
