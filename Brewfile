@@ -99,6 +99,7 @@ brew "yarn"
 brew "ykman"
 brew "yq" # like jq, for yaml
 cask "anki"
+cask "antigravity"
 cask "balenaetcher"
 cask "basictex" # for pandoc
 cask "bettermouse"
